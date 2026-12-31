@@ -1,7 +1,7 @@
 # Wei Wendy
 
 个人作品集静态预览，含 5 个顶层页面、4 个项目分类和 15 个详情页。网站已构建完成，入口是根目录的 `index.html`。
-
+直接浏览：https://wendy-q-w.github.io/Portfolio-Website/
 ## 上传到 GitHub
 
 1. 解压 ZIP，打开 `Wei-Wendy-GitHub` 文件夹。在仓库中选择 **Add file → Upload files**。
